@@ -5,8 +5,8 @@
 # bumps version and sha256 here after each tag, and never replaces the assets of a published
 # release, so the pinned sha256 stays valid.
 cask "sunny" do
-  version "0.1.0"
-  sha256 "07ee8cc1933ca33fc77571423fb67113af7837a7fbcfdd9defbf12f93fbe7e9a"
+  version "0.1.1"
+  sha256 "8180ef4bbb6976a9f8135038f49eef0c03f29279e8fe4cc8db9126f6e2f02690"
 
   url "https://github.com/abernier/sunny/releases/download/v#{version}/Sunny-arm64.dmg"
   name "Sunny"
